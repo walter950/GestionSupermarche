@@ -1,0 +1,9 @@
+CREATE DATABASE IF NOT EXISTS gestion_supermarche CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci;
+
+CREATE USER IF NOT EXISTS 'shop'@'localhost' IDENTIFIED BY '123456';
+CREATE USER IF NOT EXISTS 'shop'@'127.0.0.1' IDENTIFIED BY '123456';
+ALTER USER 'shop'@'localhost' IDENTIFIED BY '123456';
+ALTER USER 'shop'@'127.0.0.1' IDENTIFIED BY '123456';
+GRANT ALL PRIVILEGES ON gestion_supermarche.* TO 'shop'@'localhost';
+GRANT ALL PRIVILEGES ON gestion_supermarche.* TO 'shop'@'127.0.0.1';
+FLUSH PRIVILEGES;
